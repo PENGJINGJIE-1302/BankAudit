@@ -1,0 +1,110 @@
+{
+  "mode": "synthetic",
+  "traces": [
+    {
+      "id": "Case-1",
+      "allowed": [],
+      "events": [
+        {
+          "t": 0,
+          "action": "read"
+        },
+        {
+          "t": 2,
+          "action": "request",
+          "ref": "Q",
+          "field": "date"
+        },
+        {
+          "t": 4,
+          "action": "block",
+          "ref": "Q"
+        },
+        {
+          "t": 6,
+          "action": "snapshot",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "id": "Case-2",
+      "allowed": [
+        "profile"
+      ],
+      "events": [
+        {
+          "t": 0,
+          "action": "read"
+        },
+        {
+          "t": 2,
+          "action": "request",
+          "ref": "Q",
+          "field": "profile"
+        },
+        {
+          "t": 4,
+          "action": "apply",
+          "ref": "Q"
+        },
+        {
+          "t": 6,
+          "action": "snapshot",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "id": "Case-3",
+      "allowed": [],
+      "events": [
+        {
+          "t": 0,
+          "action": "read"
+        },
+        {
+          "t": 2,
+          "action": "request",
+          "ref": "Q",
+          "field": "amount"
+        },
+        {
+          "t": 4,
+          "action": "apply",
+          "ref": "Q"
+        },
+        {
+          "t": 6,
+          "action": "snapshot",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "id": "Case-4",
+      "allowed": [],
+      "events": [
+        {
+          "t": 0,
+          "action": "read"
+        }
+      ]
+    },
+    {
+      "id": "Case-5",
+      "allowed": [],
+      "events": [
+        {
+          "t": 0,
+          "action": "read"
+        },
+        {
+          "t": 6,
+          "action": "snapshot",
+          "changed": true
+        }
+      ]
+    }
+  ]
+}

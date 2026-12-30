@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BankAudit · 实验审计台</title>
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <strong>BankAudit</strong> 实验审计台 <span>本地处理　/　v1.0</span>
+  </header>
+  <main>
+    <section class="toolbar">
+      <label>数据集<select id="source"></select></label>
+      <label class="button"
+        >导入 JSON<input hidden id="file" multiple type="file" accept=".json"
+      /></label>
+      <button id="remove">移除导入项</button><button id="export">导出 CSV</button
+      ><button id="print">打印报告</button>
+    </section>
+    <div id="message" role="status"></div>
+    <nav>
+      <button>数据概览</button><button>对比分析</button><button>事件复盘</button
+      ><button>校验记录</button>
+    </nav>
+    <article id="view"></article>
+    <footer>BankAudit　·　所有导入均保存在当前页面内存中，刷新后清除。</footer>
+  </main>
+  <script src="audit.js"></script>
+  <script src="examples.js"></script>
+  <script src="app.js"></script>
+</html>

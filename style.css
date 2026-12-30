@@ -1,0 +1,202 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f2f5f8;
+  color: #193048;
+  font:
+    15px/1.65 "Microsoft YaHei",
+    sans-serif;
+}
+header {
+  background: #102b41;
+  color: white;
+  padding: 20px 5%;
+  font-size: 17px;
+}
+header strong {
+  font: bold 26px Georgia;
+  margin-right: 18px;
+  color: #82e5ca;
+}
+header span {
+  float: right;
+  color: #b3ccd6;
+  font-size: 14px;
+}
+main {
+  width: 92%;
+  max-width: 1180px;
+  margin: 24px auto;
+}
+.toolbar,
+nav,
+.cards,
+.controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+button,
+select,
+input,
+.button {
+  font: inherit;
+  background: white;
+  color: inherit;
+  border: 1px solid #cedae2;
+  padding: 7px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+select,
+input {
+  margin-left: 10px;
+  max-width: 100%;
+}
+.button,
+button:hover {
+  background: #006c62;
+  color: white;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+nav {
+  margin-top: 18px;
+  border-bottom: 1px solid #c9d5dd;
+}
+nav button {
+  border: 0;
+  background: none;
+  border-radius: 0;
+  padding: 12px 16px;
+}
+nav .active {
+  color: #006c62;
+  border-bottom: 3px solid;
+  font-weight: bold;
+  background: white;
+}
+h1 {
+  font-size: 25px;
+  margin: 22px 0 0;
+}
+h2 {
+  font-size: 18px;
+  margin: 18px 0 10px;
+}
+p,
+footer {
+  color: #546c7f;
+  margin: 7px 0 16px;
+}
+.cards section,
+.panel {
+  background: white;
+  border: 1px solid #dce5eb;
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+.cards section {
+  flex: 1;
+  min-width: 155px;
+  color: #557085;
+}
+.cards strong {
+  display: block;
+  color: #113752;
+  font-size: 26px;
+}
+.panel {
+  overflow: auto;
+  margin: 16px 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+td,
+th {
+  padding: 11px 9px;
+  border-bottom: 1px solid #e5ebef;
+  white-space: nowrap;
+}
+th {
+  background: #f3f7fa;
+  font-weight: 500;
+  color: #466176;
+}
+td:first-child {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.bar {
+  background: #e6eff1;
+  height: 7px;
+  min-width: 90px;
+  border-radius: 4px;
+}
+.bar div {
+  height: 100%;
+  background: #008977;
+  border-radius: 4px;
+}
+.warn,
+#message:not(:empty) {
+  background: #fff2de;
+  color: #874009;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin: 10px 0;
+  white-space: pre-wrap;
+}
+footer {
+  font-size: 13px;
+  margin-top: 30px;
+}
+@media (max-width: 650px) {
+  header span {
+    display: none;
+  }
+  select {
+    margin: 0;
+  }
+  main {
+    width: 96%;
+  }
+  .panel {
+    padding: 8px;
+  }
+}
+@media print {
+  nav,
+  .toolbar,
+  button,
+  footer,
+  #message {
+    display: none;
+  }
+  .panel {
+    overflow: visible;
+  }
+  table {
+    font-size: 10px;
+  }
+  th,
+  td {
+    white-space: normal;
+    padding: 4px;
+  }
+  body {
+    background: white;
+  }
+  .cards section {
+    min-width: 100px;
+  }
+}
